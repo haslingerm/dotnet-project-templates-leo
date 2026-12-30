@@ -10,7 +10,7 @@
         <PackageReference Include="coverlet.MTP" Version="10.1.1" />
         <PackageReference Include="AwesomeAssertions" Version="9.6.0" />
         <PackageReference Include="NSubstitute" Version="6.2.0"/>
-        <PackageReference Include="xunit.v3" Version="4.0.3" />
+        <PackageReference Include="xunit.v3" Version="4.0.4" />
     </ItemGroup>
     <ItemGroup>
         <Using Include="AwesomeAssertions"/>
